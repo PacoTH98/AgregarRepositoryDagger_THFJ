@@ -1,6 +1,8 @@
 Mars Photos
 ==================================
 
+Repository URL: [https://github.com/ingvega/SEDNet2.0.git](https://github.com/ingvega/SEDNet2.0.git)
+
 Mars Photos app is a demo app that shows actual images of Mars' surface. These images are
 real-life photos from Mars captured by NASA's Mars rovers. The data is stored on a Web server
 as a REST web service.
